@@ -2,10 +2,10 @@
   "format_version": "1.0.0",
   "source": {
     "filename": "guide_data_model_schema_v1.0.1.xlsx",
-    "sha256": "eba24e159ea6760c50c6cf83c8913890bd8129727f59f0fc67034397e6589b49"
+    "sha256": "0b7606f2092191b71a137e639941c5cb62014213d3f80608a663b73696807d22"
   },
   "conversion": {
-    "job_id": "b354844631be81b8b60429d34f4e02b5ffbe037cd43fbe8985e53453d0ab9dda",
+    "job_id": "75644d9d50c5e25bac50065a62ba19a98ffa0b2ce2b26891089ac3dbb163f7f9",
     "profile_sha256": "dd4837540d14ee464f49672e68cc448712e028f76b220daa5ff6a8f4e89de4f9",
     "openpyxl_version": "3.1.5",
     "rules": {
@@ -33350,6 +33350,40 @@
           "Comment": null
         },
         {
+          "VersionAdded": "v1.0.1",
+          "VersionUpdated": null,
+          "Entity": "Engagement",
+          "Sub-Entity": "Forum",
+          "Object": "ForumMessage",
+          "Column": "PostedDateTime",
+          "Description": "An ISO 8601 date and time value expressed with millisecond precision that provides date and time the message was originally posted. The value MUST be expressed using the format YYYY-MM-DDTHH:mm:ss.SSSZ set to UTC with no offset specified.",
+          "Key": null,
+          "FKReference": null,
+          "Nullable": "Y",
+          "GenericDataType": "Datetime",
+          "Default": null,
+          "Example": 42017.47574,
+          "ExampleEnumerations": null,
+          "Comment": null
+        },
+        {
+          "VersionAdded": "v1.0.1",
+          "VersionUpdated": null,
+          "Entity": "Engagement",
+          "Sub-Entity": "Forum",
+          "Object": "ForumMessage",
+          "Column": "LastEditedDateTime",
+          "Description": "An ISO 8601 date and time value expressed with millisecond precision that provides date and time of most recent edit of the message. The value MUST be expressed using the format YYYY-MM-DDTHH:mm:ss.SSSZ set to UTC with no offset specified.",
+          "Key": null,
+          "FKReference": null,
+          "Nullable": "Y",
+          "GenericDataType": "Datetime",
+          "Default": null,
+          "Example": 42017.47574,
+          "ExampleEnumerations": null,
+          "Comment": null
+        },
+        {
           "VersionAdded": "v0.1.0",
           "VersionUpdated": null,
           "Entity": "Engagement",
@@ -48085,6 +48119,23 @@
           "GenericDataType": "Datetime",
           "Default": null,
           "Example": 36941.71999,
+          "ExampleEnumerations": null,
+          "Comment": null
+        },
+        {
+          "VersionAdded": "v1.0.1",
+          "VersionUpdated": null,
+          "Entity": "Academics",
+          "Sub-Entity": "Assessment",
+          "Object": "LearnerAssessmentAttempt",
+          "Column": "SubmittedAtTime",
+          "Description": "An ISO 8601 date and time value expressed with millisecond precision that describes when the Attempt was submitted. Value will be distinct from EndedAtTime when Attempt was ended without submission.  The value MUST be expressed using the format YYYY-MM-DDTHH:mm:ss.SSSZ set to UTC with no offset specified.",
+          "Key": null,
+          "FKReference": null,
+          "Nullable": "Y",
+          "GenericDataType": "Datetime",
+          "Default": null,
+          "Example": 38792.72749,
           "ExampleEnumerations": null,
           "Comment": null
         },
@@ -152860,9 +152911,9 @@
         8124,
         8125,
         8126,
-        8153,
-        8154,
-        8155,
+        8127,
+        8128,
+        8129,
         8156,
         8157,
         8158,
@@ -152923,13 +152974,13 @@
         8213,
         8214,
         8215,
-        8216
+        8216,
+        8217,
+        8218,
+        8219
       ],
       "non_table_rows": [],
       "blank_rows": [
-        8127,
-        8128,
-        8129,
         8130,
         8131,
         8132,
@@ -152952,7 +153003,10 @@
         8149,
         8150,
         8151,
-        8152
+        8152,
+        8153,
+        8154,
+        8155
       ],
       "date_cells": [
         {
