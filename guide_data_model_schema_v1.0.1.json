@@ -2,10 +2,10 @@
   "format_version": "1.0.0",
   "source": {
     "filename": "guide_data_model_schema_v1.0.1.xlsx",
-    "sha256": "273e68936a3b509b0a4fd6bfe6f5c07e783228046534368c7635f310be0b1acd"
+    "sha256": "eba24e159ea6760c50c6cf83c8913890bd8129727f59f0fc67034397e6589b49"
   },
   "conversion": {
-    "job_id": "54a1a952f4db15fb472319b71784d3f76867af8211673ab4bbafb10607828ab3",
+    "job_id": "b354844631be81b8b60429d34f4e02b5ffbe037cd43fbe8985e53453d0ab9dda",
     "profile_sha256": "dd4837540d14ee464f49672e68cc448712e028f76b220daa5ff6a8f4e89de4f9",
     "openpyxl_version": "3.1.5",
     "rules": {
@@ -128142,6 +128142,23 @@
           "Comment": null
         },
         {
+          "VersionAdded": "v1.0.1",
+          "VersionUpdated": null,
+          "Entity": "Academics",
+          "Sub-Entity": "Enrollment",
+          "Object": "TermLookup",
+          "Column": "AcademicYearName",
+          "Description": "Name of the academic year",
+          "Key": null,
+          "FKReference": null,
+          "Nullable": "Y",
+          "GenericDataType": "String (str or text)",
+          "Default": null,
+          "Example": "2025-2026",
+          "ExampleEnumerations": null,
+          "Comment": null
+        },
+        {
           "VersionAdded": "v0.1.0",
           "VersionUpdated": null,
           "Entity": "Academics",
@@ -152842,7 +152859,7 @@
         8123,
         8124,
         8125,
-        8152,
+        8126,
         8153,
         8154,
         8155,
@@ -152905,11 +152922,11 @@
         8212,
         8213,
         8214,
-        8215
+        8215,
+        8216
       ],
       "non_table_rows": [],
       "blank_rows": [
-        8126,
         8127,
         8128,
         8129,
@@ -152934,7 +152951,8 @@
         8148,
         8149,
         8150,
-        8151
+        8151,
+        8152
       ],
       "date_cells": [
         {
