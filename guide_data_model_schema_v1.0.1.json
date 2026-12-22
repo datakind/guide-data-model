@@ -2,10 +2,10 @@
   "format_version": "1.0.0",
   "source": {
     "filename": "guide_data_model_schema_v1.0.1.xlsx",
-    "sha256": "0b7606f2092191b71a137e639941c5cb62014213d3f80608a663b73696807d22"
+    "sha256": "e7bee844b5dd16e59798003fd6e2ad185fcbdba4c4e3ca26a3c5344771b0fb16"
   },
   "conversion": {
-    "job_id": "75644d9d50c5e25bac50065a62ba19a98ffa0b2ce2b26891089ac3dbb163f7f9",
+    "job_id": "427dd5e9c6b0d9061bbfb02d2f7a6496953be597e71ce2116d3f8e6a28a7d451",
     "profile_sha256": "dd4837540d14ee464f49672e68cc448712e028f76b220daa5ff6a8f4e89de4f9",
     "openpyxl_version": "3.1.5",
     "rules": {
@@ -142006,7 +142006,7 @@
           "Description": "UUID identifying the tenant data-ownership and security boundary for this record.",
           "Key": "PK, FK",
           "FKReference": "Tenant.TenantIdentifier",
-          "Nullable": "N",
+          "Nullable": "Y",
           "GenericDataType": "UUID",
           "Default": null,
           "Example": "faf81cb3-17a1-4d0a-bbb9-fcfb46c85161",
@@ -142108,7 +142108,7 @@
           "Description": "Person identifier that created the record.",
           "Key": null,
           "FKReference": null,
-          "Nullable": "N",
+          "Nullable": "Y",
           "GenericDataType": "String (str or text)",
           "Default": null,
           "Example": 1001,
@@ -142125,7 +142125,7 @@
           "Description": "Date and time the record was created.",
           "Key": null,
           "FKReference": null,
-          "Nullable": "N",
+          "Nullable": "Y",
           "GenericDataType": "Datetime",
           "Default": "SYSUTCDATETIME()",
           "Example": 45527.41053,
