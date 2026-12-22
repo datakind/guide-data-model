@@ -1,0 +1,9 @@
+{
+  "sheets": {
+    "Index": {"header_row": 1, "headers": ["Sheet", "Description"]},
+    "DataTypes": {"header_row": 4, "last_data_row": 18, "headers": ["Data Type", "Definition", "Examples"]},
+    "Decisions": {"header_row": 1, "headers": ["KeyDecisions", "VersionAdded"]},
+    "ObjectDesc": {"header_row": 1, "headers": ["VersionAdded", "VersionUpdated", "Entity", "Sub-Entity", "Object", "Description"]},
+    "Objects": {"header_row": 1, "headers": ["VersionAdded", "VersionUpdated", "Entity", "Sub-Entity", "Object", "Column", "Description", "Key", "FKReference", "Nullable", "GenericDataType", "Default", "Example", "ExampleEnumerations", "Comment"]}
+  }
+}
